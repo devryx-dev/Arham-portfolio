@@ -1,3 +1,4 @@
+
 # ARS
 
 This is Arham's Portfolio website, built with Next.js, React, ShadCN UI, and Tailwind CSS.
@@ -27,4 +28,4 @@ git push -u origin main
 - Interactive landing page with particle background.
 - Responsive design for mobile and desktop.
 - Showcase section for projects.
-- Clean, modern theme using Purple (#822DFA) and White.# ARS
+- Clean, modern theme using Purple (#822DFA) and White.
