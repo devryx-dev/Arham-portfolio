@@ -19,15 +19,15 @@
       "imageHint": "fashion store"
     },
     {
-      "id": "project-ex",
-      "description": "Exam Center Website",
-      "imageUrl": "https://images.unsplash.com/photo-1434030216411-0b793f4b4173?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHx8ZXhhbSUyMGNlbnRlcnxlbnwwfHx8fDE3NzE3NTgyOTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      "imageHint": "exam center"
+      "id": "project-3p",
+      "description": "3P - Hand Tracking App",
+      "imageUrl": "https://images.unsplash.com/photo-1531746790731-6c087fecd05a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxoYW5kJTIwdHJhY2tpbmd8ZW58MHx8fHwxNzczNTk0MjQyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "hand tracking"
     },
     {
       "id": "project-sf",
       "description": "SkillForge Platform",
-      "imageUrl": "https://images.unsplash.com/photo-1590402494693-bd0499aefe00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYWFzJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3NzI0NDI2NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1590402494693-bd0499aefe00?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzYWFzJTIwY29sbGFib3JhdGlvbnxlbnwwfHx8fDE3MjI0NDI2NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "saas collaboration"
     }
   ]

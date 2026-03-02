@@ -1,9 +1,8 @@
-
 "use client";
 
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, Layout } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Portfolio() {
@@ -23,11 +22,12 @@ export function Portfolio() {
       tags: ["Finance", "Management"]
     },
     {
-      id: "project-ex",
-      title: "EX – Exam Center Website",
-      desc: "A comprehensive platform designed for exam centers to manage student records, schedules, and educational resources.",
+      id: "project-3p",
+      title: "3P – Hand Tracking App",
+      desc: "3P is a modern hand-tracking application that uses computer vision technology to detect and track real-time hand movements. It supports gesture recognition, interactive controls, and motion-based system interactions for smart and AI-powered applications.",
       link: "https://3d-space-editor.netlify.app",
-      tags: ["Education", "Dashboard"]
+      tags: ["AI", "Computer Vision"],
+      hasShowcase: true
     }
   ];
 
@@ -76,15 +76,24 @@ export function Portfolio() {
                     {project.desc}
                   </p>
                   
-                  <div className="pt-6">
+                  <div className="pt-6 flex flex-col sm:flex-row gap-3">
                     <Button 
                       asChild
-                      className="w-full px-8 h-14 bg-primary hover:bg-primary/90 text-primary-foreground rounded-xl font-black text-base transition-all shadow-xl shadow-primary/20 hover:scale-[1.02] active:scale-95"
+                      className="flex-1 px-4 h-14 bg-primary hover:bg-primary/90 text-primary-foreground rounded-xl font-black text-sm transition-all shadow-xl shadow-primary/20 hover:scale-[1.02] active:scale-95"
                     >
                       <a href={project.link} target="_blank" rel="noopener noreferrer">
                         Live Demo <ExternalLink className="ml-2 h-4 w-4" />
                       </a>
                     </Button>
+                    
+                    {project.hasShowcase && (
+                      <Button 
+                        variant="outline"
+                        className="flex-1 px-4 h-14 border-2 border-primary/20 hover:border-primary hover:bg-primary/5 text-primary rounded-xl font-black text-sm transition-all hover:scale-[1.02] active:scale-95"
+                      >
+                        Showcase <Layout className="ml-2 h-4 w-4" />
+                      </Button>
+                    )}
                   </div>
                 </div>
               </div>
