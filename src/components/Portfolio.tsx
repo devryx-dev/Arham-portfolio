@@ -1,8 +1,9 @@
+
 "use client";
 
 import Image from "next/image";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { ExternalLink, Layout } from "lucide-react";
+import { ExternalLink, Layout, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export function Portfolio() {
@@ -35,6 +36,7 @@ export function Portfolio() {
     <section id="portfolio" className="py-32 bg-background relative overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="text-center mb-20">
+          <span className="text-primary font-bold uppercase tracking-widest text-sm mb-4 block">Portfolio</span>
           <h2 className="font-headline text-5xl md:text-6xl font-black mb-6 text-foreground">Featured Projects</h2>
           <p className="text-foreground/50 max-w-xl mx-auto text-lg">
             A selection of my latest work, combining complex functionality with high-end design.
@@ -89,9 +91,11 @@ export function Portfolio() {
                     {project.hasShowcase && (
                       <Button 
                         variant="outline"
-                        className="flex-1 px-4 h-14 border-2 border-primary/20 hover:border-primary hover:bg-primary/5 text-primary rounded-xl font-black text-sm transition-all hover:scale-[1.02] active:scale-95"
+                        className="flex-1 px-4 h-14 border-2 border-primary/20 hover:border-primary hover:bg-primary/5 text-primary rounded-xl font-black text-sm transition-all hover:scale-[1.02] active:scale-95 group/showcase"
                       >
-                        Showcase <Layout className="ml-2 h-4 w-4" />
+                        <span className="flex items-center gap-2">
+                          Showcase <Layout className="h-4 w-4" />
+                        </span>
                       </Button>
                     )}
                   </div>
